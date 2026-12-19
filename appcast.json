@@ -1,12 +1,12 @@
 {
-  "version": "0.4.4",
-  "build": 15,
-  "notes": "Updates are more punctual: Folio now checks for a new version shortly after launch and every 30 minutes while running — it used to be once every 6 hours, so a fresh release could sit unnoticed all day. If you pick Later, Folio won't ask about that same version again until you quit. Also fixed: after installing an update, the old window could get stuck on Installing update and refuse to close — the old instance now quits cleanly as the new version opens. Temporary update files are removed after a successful install.",
-  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.4-15.zip",
-  "sha256": "d0691d656e97f72ce67267d1341cfa2d983f07745e852bae50243bc9072957c7",
-  "size": 1696236,
+  "version": "0.4.5",
+  "build": 16,
+  "notes": "After an update, the old version now closes itself. Folio quits the previous instance first (dismissing the update panel cleanly), then opens the new version — so the Dock no longer shows a second icon. If a leftover instance from an older version is still running, the new version closes it on launch too.",
+  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.5-16.zip",
+  "sha256": "fb9fdf9cf7be800d002d1ad01cef6a127631786bea99a025ed6e48c8b2131bec",
+  "size": 1698468,
   "minOS": "14.0",
-  "dmg": "Folio-0.4.4-15.dmg",
-  "dmgSize": 1891820,
-  "notesZh": "更新检查更及时：启动后即检查一次，运行期间每 30 分钟后台检查一次（原来 6 小时才查一次，当天发的新版可能一直不弹窗）。点「稍后」之后，本次运行内不再为同一版本反复弹窗。另修复：在线更新完成后旧窗口可能卡在「正在安装更新」且关不掉的问题——新版本启动后旧进程会正常退出；安装成功后自动清理临时文件。"
+  "dmg": "Folio-0.4.5-16.dmg",
+  "dmgSize": 1894341,
+  "notesZh": "更新后旧版本会自动关掉：Folio 先让旧进程收起更新面板并正常退出，再打开新版本——Dock 上不会再出现第二个图标。如果还有旧版本的残留实例在运行，新版本启动后也会自动把它关掉。"
 }
