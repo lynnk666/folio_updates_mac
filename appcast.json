@@ -1,12 +1,12 @@
 {
-  "version": "0.4.5",
-  "build": 16,
-  "notes": "After an update, the old version now closes itself. Folio quits the previous instance first (dismissing the update panel cleanly), then opens the new version — so the Dock no longer shows a second icon. If a leftover instance from an older version is still running, the new version closes it on launch too.",
-  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.5-16.zip",
-  "sha256": "fb9fdf9cf7be800d002d1ad01cef6a127631786bea99a025ed6e48c8b2131bec",
-  "size": 1698468,
+  "version": "0.4.6",
+  "build": 17,
+  "notes": "The Folio app menu now includes Visit Website: one click opens the official site in your browser.",
+  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.6-17.zip",
+  "sha256": "06097cb7f06e260777f92539a46ba0c98a44edee17e0727886dacca61b8b1f39",
+  "size": 1698967,
   "minOS": "14.0",
-  "dmg": "Folio-0.4.5-16.dmg",
-  "dmgSize": 1894341,
-  "notesZh": "更新后旧版本会自动关掉：Folio 先让旧进程收起更新面板并正常退出，再打开新版本——Dock 上不会再出现第二个图标。如果还有旧版本的残留实例在运行，新版本启动后也会自动把它关掉。"
+  "dmg": "Folio-0.4.6-17.dmg",
+  "dmgSize": 1894677,
+  "notesZh": "应用菜单新增「访问官网」入口，点击即可在浏览器中打开 Folio 官网。"
 }
