@@ -1,12 +1,12 @@
 {
-  "version": "0.4.2",
-  "build": 13,
-  "notes": "Real byte-level copy progress with percentage, cancelable transfers mid-copy, and a spinner on the folder being copied. Improved localization for transfer messages.",
-  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.2-13.zip",
-  "sha256": "3fd4dc0c367dbcadf923efb2bba034ef093d228a7d7ca38eed0e868c64f58d87",
-  "size": 1587942,
+  "version": "0.4.3",
+  "build": 14,
+  "notes": "New: Receive Files. Open it from the File menu (⇧⌘R), scan the QR code with your phone, and the files you pick land straight in the folder you're looking at — iPhone or Android, no app needed. Progress shows on both ends, and name clashes are saved alongside automatically. Also: the app now explains why it wants local network access.",
+  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.3-14.zip",
+  "sha256": "7c53f0d16dbe84710afa10834d28166416d944d10467e1914ecfd27bab806330",
+  "size": 1693617,
   "minOS": "14.0",
-  "dmg": "Folio-0.4.2-13.dmg",
-  "dmgSize": 1766644,
-  "notesZh": "复制进度升级：真实字节级百分比进度、复制过程中可随时取消、正在复制的文件夹显示 loading 转圈；完善传输相关多语言文案。"
+  "dmg": "Folio-0.4.3-14.dmg",
+  "dmgSize": 1887286,
+  "notesZh": "新增「接收文件」：在「文件」菜单（⇧⌘R）打开面板，用手机扫码，选好的文件直接存进当前文件夹——iPhone、安卓都行，手机不用装 App。两端都有实时进度，重名文件自动加序号保存，不弹窗打断。"
 }
