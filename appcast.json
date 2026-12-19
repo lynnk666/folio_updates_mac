@@ -1,12 +1,12 @@
 {
-  "version": "0.4.3",
-  "build": 14,
-  "notes": "New: Receive Files. Open it from the File menu (⇧⌘R), scan the QR code with your phone, and the files you pick land straight in the folder you're looking at — iPhone or Android, no app needed. Progress shows on both ends, and name clashes are saved alongside automatically. Also: the app now explains why it wants local network access.",
-  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.3-14.zip",
-  "sha256": "7c53f0d16dbe84710afa10834d28166416d944d10467e1914ecfd27bab806330",
-  "size": 1693617,
+  "version": "0.4.4",
+  "build": 15,
+  "notes": "Updates are more punctual: Folio now checks for a new version shortly after launch and every 30 minutes while running — it used to be once every 6 hours, so a fresh release could sit unnoticed all day. If you pick Later, Folio won't ask about that same version again until you quit. Also fixed: after installing an update, the old window could get stuck on Installing update and refuse to close — the old instance now quits cleanly as the new version opens. Temporary update files are removed after a successful install.",
+  "url": "https://folio-cuy.pages.dev/files/Folio-0.4.4-15.zip",
+  "sha256": "d0691d656e97f72ce67267d1341cfa2d983f07745e852bae50243bc9072957c7",
+  "size": 1696236,
   "minOS": "14.0",
-  "dmg": "Folio-0.4.3-14.dmg",
-  "dmgSize": 1887286,
-  "notesZh": "新增「接收文件」：在「文件」菜单（⇧⌘R）打开面板，用手机扫码，选好的文件直接存进当前文件夹——iPhone、安卓都行，手机不用装 App。两端都有实时进度，重名文件自动加序号保存，不弹窗打断。"
+  "dmg": "Folio-0.4.4-15.dmg",
+  "dmgSize": 1891820,
+  "notesZh": "更新检查更及时：启动后即检查一次，运行期间每 30 分钟后台检查一次（原来 6 小时才查一次，当天发的新版可能一直不弹窗）。点「稍后」之后，本次运行内不再为同一版本反复弹窗。另修复：在线更新完成后旧窗口可能卡在「正在安装更新」且关不掉的问题——新版本启动后旧进程会正常退出；安装成功后自动清理临时文件。"
 }
